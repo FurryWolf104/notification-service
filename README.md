@@ -1,0 +1,2 @@
+Данный сервис тесно связан с https://github.com/FurryWolf104/WorkWithDB/tree/feature/kafka
+Там вся информация в файле README.md (https://github.com/FurryWolf104/WorkWithDB/blob/feature/kafka/README.md)!
